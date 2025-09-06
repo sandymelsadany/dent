@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة ابتسامة القاهرة - طب الأسنان</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .hero-overlay {
+            background: rgba(0, 114, 188, 0.6);
+        }
+        .calligraphy {
+            font-family: 'Arial', sans-serif;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <i data-feather="smile" class="text-blue-600 w-8 h-8 mr-2"></i>
+                <h1 class="text-2xl font-bold text-blue-600">عيادة ابتسامة القاهرة</h1>
+            </div>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8 space-x-reverse">
+                    <li><a href="#home" class="text-blue-600 font-medium hover:text-blue-800">الرئيسية</a></li>
+                    <li><a href="#about" class="hover:text-blue-600">عن العيادة</a></li>
+                    <li><a href="#services" class="hover:text-blue-600">الخدمات</a></li>
+                    <li><a href="#team" class="hover:text-blue-600">الفريق الطبي</a></li>
+                    <li><a href="#gallery" class="hover:text-blue-600">قبل وبعد</a></li>
+                    <li><a href="#testimonials" class="hover:text-blue-600">آراء المرضى</a></li>
+                    <li><a href="#contact" class="hover:text-blue-600">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <button class="md:hidden">
+                <i data-feather="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <img src="http://static.photos/medical/1200x630/1" alt="مريض مبتسم" class="absolute inset-0 w-full h-full object-cover">
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <h1 class="calligraphy text-5xl md:text-6xl font-bold mb-6" data-aos="fade-down">ابتسامتك سر جمالك</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                نقدم رعاية أسنان عالية الجودة باستخدام أحدث التقنيات لضمان ابتسامة صحية وجميلة
+            </p>
+            <a href="#booking" class="bg-white text-blue-600 hover:bg-blue-50 px-8 py-3 rounded-full font-bold text-lg shadow-lg transition duration-300 inline-block" data-aos="zoom-in" data-aos-delay="400">
+                احجز موعدك الآن
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold text-blue-600 mb-6">عن عيادتنا</h2>
+                    <p class="text-lg mb-4">
+                        عيادة ابتسامة القاهرة هي مركز متكامل لطب وتجميل الأسنان يقع في قلب القاهرة، نقدم خدماتنا منذ أكثر من 15 عامًا.
+                    </p>
+                    <p class="text-lg mb-6">
+                        تحت إشراف الدكتور أحمد عبد الله، استشاري طب وجراحة الأسنان، وخريج جامعة القاهرة بتقدير امتياز مع مرتبة الشرف.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 w-5 h-5 mt-1 mr-2"></i>
+                            <span>أحدث أجهزة التشخيص والعلاج الرقمي</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 w-5 h-5 mt-1 mr-2"></i>
+                            <span>فريق طبي على أعلى مستوى من الخبرة</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 w-5 h-5 mt-1 mr-2"></i>
+                            <span>معايير عالمية في التعقيم والوقاية</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="http://static.photos/medical/640x360/2" alt="الدكتور أحمد عبد الله" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-600 mb-16" data-aos="fade-down">خدماتنا</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="zoom-in">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="align-center" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">تقويم الأسنان</h3>
+                    <p class="text-gray-600">
+                        علاج مشاكل إطباق الأسنان وتعديلها باستخدام أحدث أنواع التقويم الشفاف والمعدني
+                    </p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="droplet" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">حشوات تجميلية</h3>
+                    <p class="text-gray-600">
+                        حشوات بيضاء طبيعية المظهر بدلاً من الحشوات المعدنية التقليدية
+                    </p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="sun" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">تبييض الأسنان</h3>
+                    <p class="text-gray-600">
+                        جلسات تبييض آمنة وفعالة تعيد لأسنانك بياضها الناصع في جلسة واحدة
+                    </p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="zoom-in">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="anchor" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">زراعة الأسنان</h3>
+                    <p class="text-gray-600">
+                        حل دائم ومتين لتعويض الأسنان المفقودة باستخدام أحدث أنظمة الزرع السويسرية
+                    </p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="wind" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">تنظيف الأسنان</h3>
+                    <p class="text-gray-600">
+                        إزالة الجير والبقع للحفاظ على صحة اللثة ومنع التسوس
+                    </p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-blue-500 mb-4">
+                        <i data-feather="star" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">ابتسامة هوليوود</h3>
+                    <p class="text-gray-600">
+                        تصميم ابتسامة متكاملة باستخدام عدسات اللومينير أو الفينير
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical Team -->
+    <section id="team" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-600 mb-16" data-aos="fade-down">فريقنا الطبي</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Doctor 1 -->
+                <div class="text-center" data-aos="zoom-in">
+                    <img src="https://wellingtonregional.com/wp-content/uploads/2022/05/doctors_visit.jpg" alt="الدكتور أحمد عبد الله" class="w-48 h-48 rounded-full object-cover mx-auto mb-4 shadow-md">
+                    <h3 class="text-xl font-bold">د. أحمد عبد الله</h3>
+                    <p class="text-blue-500">استشاري طب وجراحة الأسنان</p>
+                    <p class="text-gray-600 mt-2">خبرة 15 عامًا في زراعة وتجميل الأسنان</p>
+                </div>
+                
+                <!-- Doctor 2 -->
+                <div class="text-center" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://headshots-inc.com/wp-content/uploads/2021/01/Professional-Headshot-Examples-31-1.jpg" alt="الدكتورة منى حسين" class="w-48 h-48 rounded-full object-cover mx-auto mb-4 shadow-md">
+                    <h3 class="text-xl font-bold">د. منى حسين</h3>
+                    <p class="text-blue-500">أخصائي تقويم الأسنان</p>
+                    <p class="text-gray-600 mt-2">خريجة جامعة عين شمس بتقدير امتياز</p>
+                </div>
+                
+                <!-- Doctor 3 -->
+                <div class="text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/people/320x240/3" alt="الدكتور خالد محمود" class="w-48 h-48 rounded-full object-cover mx-auto mb-4 shadow-md">
+                    <h3 class="text-xl font-bold">د. خالد محمود</h3>
+                    <p class="text-blue-500">أخصائي علاج الجذور</p>
+                    <p class="text-gray-600 mt-2">حاصل على ماجستير علاج الجذور من ألمانيا</p>
+                </div>
+                
+                <!-- Doctor 4 -->
+                <div class="text-center" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="http://static.photos/people/320x240/4" alt="الدكتورة أحمد علي" class="w-48 h-48 rounded-full object-cover mx-auto mb-4 shadow-md">
+                    <h3 class="text-xl font-bold">د. أحمد علي</h3>
+                    <p class="text-blue-500">أخصائية أسنان الأطفال</p>
+                    <p class="text-gray-600 mt-2">خبرة في التعامل مع الأطفال وخلق جو مريح</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Gallery -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-600 mb-16" data-aos="fade-down">معرض قبل وبعد</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Case 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="flip-left">
+                    <div class="relative">
+                        <img src="http://static.photos/medical/640x360/10" alt="قبل العلاج" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-blue-600 opacity-0 hover:opacity-90 flex items-center justify-center transition duration-300">
+                            <span class="text-white font-bold text-lg">قبل العلاج</span>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="http://static.photos/medical/640x360/11" alt="بعد العلاج" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-green-500 opacity-0 hover:opacity-90 flex items-center justify-center transition duration-300">
+                            <span class="text-white font-bold text-lg">بعد العلاج</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold">حالة تقويم أسنان</h3>
+                        <p class="text-gray-600 text-sm">مدة العلاج: 18 شهرًا</p>
+                    </div>
+                </div>
+                
+                <!-- Case 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="flip-left" data-aos-delay="100">
+                    <div class="relative">
+                        <img src="http://static.photos/medical/640x360/12" alt="قبل العلاج" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-blue-600 opacity-0 hover:opacity-90 flex items-center justify-center transition duration-300">
+                            <span class="text-white font-bold text-lg">قبل العلاج</span>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="http://static.photos/medical/640x360/13" alt="بعد العلاج" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-green-500 opacity-0 hover:opacity-90 flex items-center justify-center transition duration-300">
+                            <span class="text-white font-bold text-lg">بعد العلاج</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold">حالة تبييض أسنان</h3>
+                        <p class="text-gray-600 text-sm">جلسة واحدة لمدة ساعة</p>
+                    </div>
+                </div>
+                
+                <!-- Case 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="flip-left" data-aos-delay="200">
+                    <div class="relative">
+                        <img src="http://static.photos/medical/640x360/14" alt="قبل العلاج" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-blue-600 opacity-0 hover:opacity-90 flex items-center justify-center transition duration-300">
+                            <span class="text-white font-bold text-lg">قبل العلاج</span>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="http://static.photos/medical/640x360/15" alt="بعد العلاج" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-green-500 opacity-0 hover:opacity-90 flex items-center justify-center transition duration-300">
+                            <span class="text-white font-bold text-lg">بعد العلاج</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold">حالة زراعة أسنان</h3>
+                        <p class="text-gray-600 text-sm">3 جلسات على مدار شهرين</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-600 mb-16" data-aos="fade-down">آراء مرضانا</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/5" alt="محمد السيد" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold">محمد السيد</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">
+                        "تجربة رائعة مع دكتور أحمد في زراعة الأسنان، الفريق كله محترف والنتيجة ممتازة. أشعر بثقة كبيرة في ابتسامتي الآن."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/6" alt="سارة محمود" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold">سارة محمود</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">
+                        "الدكتورة منى كانت رائعة في متابعة حالة تقويم أسناني، العيادة نظيفة جدًا والأجهزة حديثة. أنصح الجميع بهذه العيادة."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/7" alt="علي حسن" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold">علي حسن</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">
+                        "جربت تبييض الأسنان وكانت النتيجة مذهلة، الفريق كله ودود ومحترف. الأسعار مناسبة جدًا مقارنة بالجودة المقدمة."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-20 bg-blue-600 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-down">الأسعار والعروض</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="bg-white text-gray-800 rounded-lg overflow-hidden shadow-xl" data-aos="zoom-in">
+                    <div class="bg-blue-500 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold text-center">حزمة تبييض الأسنان</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold">1,500</span>
+                            <span class="text-lg">جنيه</span>
+                        </div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>جلسة تبييض واحدة</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>متابعة بعد أسبوع</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>هلام تبييض منزلي</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg font-bold transition duration-300">
+                            احجز الآن
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Package 2 -->
+                <div class="bg-white text-gray-800 rounded-lg overflow-hidden shadow-xl" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bg-blue-700 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold text-center">حزمة الفحص الشامل</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold">800</span>
+                            <span class="text-lg">جنيه</span>
+                        </div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>فحص كامل للأسنان</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>أشعة بانوراما</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>تنظيف أسنان احترافي</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>تقرير مفصل عن الحالة</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg font-bold transition duration-300">
+                            احجز الآن
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Package 3 -->
+                <div class="bg-white text-gray-800 rounded-lg overflow-hidden shadow-xl" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bg-blue-500 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold text-center">زراعة الأسنان</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold">8,000</span>
+                            <span class="text-lg">جنيه</span>
+                        </div>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>زرعة سويسرية عالية الجودة</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>تاج بورسلين</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>3 جلسات متابعة</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i>
+                                <span>ضمان 5 سنوات</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg font-bold transition duration-300">
+                            احجز الآن
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-blue-600 mb-16" data-aos="fade-down">اتصل بنا</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold mb-6">معلومات التواصل</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-feather="map-pin" class="text-blue-500 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold">العنوان</h4>
+                                    <p class="text-gray-600">15 شارع التحرير، وسط البلد، القاهرة</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="phone" class="text-blue-500 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold">الهاتف</h4>
+                                    <p class="text-gray-600">01001234567 - 0223456789</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="mail" class="text-blue-500 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold">البريد الإلكتروني</h4>
+                                    <p class="text-gray-600">info@cairo-smile.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="clock" class="text-blue-500 w-5 h-5 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold">ساعات العمل</h4>
+                                    <p class="text-gray-600">من السبت إلى الخميس: 10 صباحًا - 10 مساءً</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold mb-6">أرسل رسالة</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">الاسم بالكامل</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">البريد الإلكتروني</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone" class="block text-gray-700 mb-2">رقم الهاتف</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-gray-700 mb-2">الرسالة</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-bold transition duration-300">
+                                إرسال الرسالة
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-16 bg-blue-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6" data-aos="fade-down">احجز موعدك الآن</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-up">
+                تواصل معنا لحجز موعد أو استشارة مجانية عبر الواتساب أو الهاتف
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6 sm:space-x-reverse">
+                <a href="#" class="bg-green-500 hover:bg-green-600 px-8 py-3 rounded-full font-bold text-lg shadow-lg transition duration-300 inline-flex items-center justify-center" data-aos="zoom-in">
+                    <i data-feather="message-circle" class="w-5 h-5 mr-2"></i>
+                    تواصل عبر الواتساب
+                </a>
+                <a href="tel:01001234567" class="bg-white text-blue-800 hover:bg-gray-100 px-8 py-3 rounded-full font-bold text-lg shadow-lg transition duration-300 inline-flex items-center justify-center" data-aos="zoom-in" data-aos-delay="200">
+                    <i data-feather="phone" class="w-5 h-5 mr-2"></i>
+                    اتصل بنا الآن
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">عيادة ابتسامة القاهرة</h3>
+                    <p class="text-gray-400">
+                        مركز متكامل لطب وتجميل الأسنان يقدم خدمات عالية الجودة باستخدام أحدث التقنيات العالمية.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition duration-300">الرئيسية</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition duration-300">عن العيادة</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">الخدمات</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-300">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">الخدمات</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">تقويم الأسنان</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">زراعة الأسنان</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">تبييض الأسنان</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">حشوات تجميلية</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">تابعنا</h4>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="#" class="bg-gray-700 hover:bg-blue-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-blue-400 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-pink-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-red-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                            <i data-feather="youtube" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold mb-2">اشترك في النشرة البريدية</h5>
+                        <div class="flex">
+                            <input type="email" placeholder="بريدك الإلكتروني" class="px-4 py-2 rounded-r-lg focus:outline-none text-gray-800 w-full">
+                            <button class="bg-blue-600 hover:bg-blue-700 px-4 rounded-l-lg">
+                                <i data-feather="send" class="w-5 h-5 text-white"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 عيادة ابتسامة القاهرة. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
